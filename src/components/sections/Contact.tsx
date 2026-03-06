@@ -7,17 +7,17 @@ import SectionHeading from "@/components/ui/SectionHeading";
 const socials = [
   {
     icon: FiGithub,
-    href: "https://github.com/vinay-maurya",
+    href: "https://github.com/vinaymaurya14",
     label: "GitHub",
   },
   {
     icon: FiLinkedin,
-    href: "https://linkedin.com/in/vinay-maurya",
+    href: "https://linkedin.com/in/vinaymaurya14",
     label: "LinkedIn",
   },
   {
     icon: FiTwitter,
-    href: "https://twitter.com/vinay_maurya",
+    href: "https://twitter.com/vinaymaurya14",
     label: "Twitter",
   },
 ];
@@ -32,11 +32,11 @@ export default function Contact() {
         />
         <FadeIn>
           <a
-            href="mailto:vinay@example.com"
+            href="mailto:vinay34978@gmail.com"
             className="inline-block text-2xl font-semibold text-foreground transition-colors hover:text-accent sm:text-3xl"
           >
             <FiMail className="mr-3 inline-block" />
-            vinay@example.com
+            vinay34978@gmail.com
           </a>
           <div className="mt-8 flex justify-center gap-6">
             {socials.map((s) => (

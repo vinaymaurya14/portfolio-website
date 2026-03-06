@@ -52,7 +52,7 @@ export default function Hero() {
           className="flex flex-wrap items-center justify-center gap-4"
         >
           <Button
-            href="https://github.com/vinay-maurya"
+            href="https://github.com/vinaymaurya14"
             target="_blank"
             rel="noopener noreferrer"
             variant="primary"
