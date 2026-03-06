@@ -12,7 +12,7 @@ const socials = [
   },
   {
     icon: FiLinkedin,
-    href: "https://linkedin.com/in/vinaymaurya14",
+    href: "https://www.linkedin.com/in/vinay-maurya-2a3995112/",
     label: "LinkedIn",
   },
   {
